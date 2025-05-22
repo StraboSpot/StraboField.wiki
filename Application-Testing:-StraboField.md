@@ -17,38 +17,50 @@ If you have any questions or suggestions, please contact us at strabospot@gmail.
 **If you find a problem with the app please click the `Issues` button above and fill out a ticket.**  
 
 ***
-### Device Check 
-_**Test the app on various apple and android mobile phones and tablets**_
-- [ ] Can the app be installed on the device?
-- [ ] Does the app continue normal function if there is an incoming SMS, call, or local message from another app?
-- [ ] Does the app continue normal function if a push message is coming from another app (think of: twitter mentions, whatsapp message, wordfeud invitation, etc).
-- [ ] Does the app interact with the GPS sensor correctly (switch on/off, retrieve GPS data)?
+### Device Check [est. 3 min]
+_**Follow the instructions below and report any issues, bugs, or unexpected actions while using StraboField. Use any and all devices you have available (apple, android, phone, tablet). **_
+- [ ] Uninstall StraboField on your device
+- [ ] Install StraboField on your device from the application store
+- [ ] Open a project from device or server
+- [ ] Use the app (options for 'use the app:' add spots, lines, polygons, take images, sketch and create image basemaps, collect samples, take measurements, add notes, create and add tags, change map baselayers, move around on the map, add rock types) 
+- [ ] Have a friend or neighbor call or text you while using the app. Alternatively, text yourself from a different device
+- [ ] Try using the device while you have timed notification delivery (social media applications, game invites)
+- [ ] Add spots and use the app, turn off your GPS, keep using the app (add metadata, take measurements, add spots), turn GPS back on
+- [ ] Click the home menu icon, close the home menu
+- [ ] Click the notebook icon, close the notebook 
+- [ ] Route to a grocery store with your phone map application, switch back to the StraboField app and continue use
+- [ ] Play music or a video on your phone, switch back to StraboField and use the app 
+
+Device Specifics: 
 - [ ] Is functionality defined for all device buttons or keys when the app is in use?
 - [ ] If the device has a “**back**” button, does the “back” button take user to the previous screen?
-- [ ] Does the "**main menu**" (house in upper left corner) button show the app home menu?
-- [ ] Can the app be de-installed from the device?
-- [ ] Does the application function as expected after re-installation?
 - [ ] Are all touch screen positions (buttons) working when a screen protector is used?
 - [ ] Does the app interfere with other apps when in background/multitasking mode (using GPS, playing music, etc.)?
 
 ***
-### Network Specific Check
-- [ ] Does the app behave according to specification if connected to the internet through Wi-Fi? LTE? 5G? 3G?
-- [ ] Does the app behave according to specification if it is out of network reach (or airplane mode)?
-- [ ] Does the app resume working when it gets back into network reach from outside reach of the network?
-- [ ] Does the app still work correctly when tethering or otherwise connected to another device?
+### Network Specific Check [est. 4 min]
+_**Follow the instructions below and report any issues, bugs, or unexpected actions while using StraboField. Use any and all devices you have available (apple, android, phone, tablet). **_
+- [ ] Open StraboField and use the app (options for 'use the app:' add spots, lines, polygons, take images, sketch and create image basemaps, collect samples, take measurements, add notes, create and add tags, change map baselayers, move around on the map, add rock types) 
+- [ ] Turn on wifi, continue using StraboField
+- [ ] Turn off wifi, continue using StraboField 
+- [ ] Turn on airplane mode on device, continue using StraboField
+- [ ] Turn off airplane mode on device, continue using StraboField
+- [ ] Connect via bluetooth to a different device or use your device as a hotspot, continue using StraboField 
+- [ ] Walk to a notorious service deadzone (if you have one), use StraboField
 
 ***
 ### Login
-- [ ] Able to login by touching the User Profile section above Spots in Menu?
-- [ ] Able to logout?
+- [ ] Log out of your StraboField account on the application (Home Menu > Manage: My StraboSpot > Log out) 
+- [ ] Log back into your StraboField account 
 
 ***
 ### Manage
-- My StraboSpot
-  - [ ] Able to upload/download project to StraboSpot server?
-  - [ ] Able to start a new project?
-  - [ ] Able to switch projects?
+- My StraboSpot [est. 3 min] 
+  - [ ] Upload your current StraboField project to the server (Home > Manage: Upload and Backup) 
+  - [ ] Backup your current project to your device
+  - [ ] Start a new project (Home > Manage: My StraboSpot > Start a New Project). Add a few spots 
+  - [ ] Switch to a new project from server or device (Home > Manage: My StraboSpot) 
+
   - [ ] Able to export/import project to device?
   - [ ] Do all the buttons on Manage Project page function correctly?
 
