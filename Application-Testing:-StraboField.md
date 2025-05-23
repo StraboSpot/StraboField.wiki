@@ -55,33 +55,34 @@ _**Follow the instructions below and report any issues, bugs, or unexpected acti
 
 ***
 ### Manage
-- My StraboSpot [est. 3 min] 
-  - [ ] Upload your current StraboField project to the server (Home > Manage: Upload and Backup) 
-  - [ ] Backup your current project to your device
-  - [ ] Start a new project (Home > Manage: My StraboSpot > Start a New Project). Add a few spots 
-  - [ ] Switch to a new project from server or device (Home > Manage: My StraboSpot) 
+#### My StraboSpot [est. 3 min] 
+- [ ] Upload your current StraboField project to the server (Home > Manage: Upload and Backup) 
+- [ ] Backup your current project to your device
+- [ ] Start a new project (Home > Manage: My StraboSpot > Start a New Project). Add a few spots 
+- [ ] Switch to a new project from server or device (Home > Manage: My StraboSpot) 
+- [ ] Able to export/import project to device?
+- [ ] Do all the buttons on Manage Project page function correctly?
 
-  - [ ] Able to export/import project to device?
-  - [ ] Do all the buttons on Manage Project page function correctly?
+#### Active Project [4 min.]
+- [ ] Edit the active project name (Home > Manage: Active Project > Active Project: > Basic Info: Project Name)
+- [ ] Create a new dataset (Home > Manage: Active Project > Project Datasets > + Button)
+- [ ] Delete new dataset (Home > Manage: Active Project > Project Datasets > Pencil Button)
+- [ ] Add new daily note (Home > Manage: Active Project > Active Project: > Daily Notes > Add New Daily Note)
+- [ ] Delete new daily note
+- [ ] Add new technical details (Instruments, GPS datum, magnetic declination)? (Home > Manage: Active Project > Active Project: > Technical Details)
+- [ ] Add general details (ORCID, other team members, area of interest, purpose of study, grant ID, funding agency)?
+- [ ] Make project public using toggle in Privacy Settings section
+- [ ] Make project private using toggle in Privacy Settings section
+- [ ] Any UI or functional concerns?
 
-- Active Project
-   - [ ] Able to edit project name?
-   - [ ] Able to set up a new day and delete it?
-   - [ ] Able to add notes? 
-   - [ ] Able to add technical details (Instruments, GPS datum, magnetic declination)?
-   - [ ] Able to add general details (ORCID, other team members, area of interest, purpose of study, grant ID, funding agency)?
-   - [ ] Able to add daily notes? Able to delete daily notes? 
-   - [ ] Able to make project public and private (toggle)? 
-   - [ ] Any UI or functional concerns? 
- 
- - [ ] Preferences > Shortcuts > Able to toggle page controls?  
- - [ ] Preferences > Naming Conventions > Able to enter naming conventions?
- - [ ] Preferences > Miscellaneous > Able to toggle Testing Mode on/off? 
-
- - [ ] Help > Documentation > Able to open and close files? 
+#### Preferences [est. 1 min]
+- [ ] Home Menu > Preferences > Shortcuts > Able to toggle page controls?  
+- [ ] Home Menu > Preferences > Naming Conventions > Able to enter naming conventions for spots? For image basemaps/strat section spots? For samples? 
+- [ ] Preferences > Miscellaneous > Able to toggle Testing Mode on/off? 
+- [ ] Help > Documentation > Able to open and close files? 
 
 ***
-### Maps
+### Maps 
 - [ ] Do all the buttons on Main Map page function correctly?
 - [ ] Does that map display when `Main Map` is opened through the menu or with the icon in the Spot's Page?
 - [ ] Able to plot a spot,  line, or polygon? Edit?
