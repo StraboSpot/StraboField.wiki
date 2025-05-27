@@ -49,7 +49,7 @@ _**Follow the instructions below and report any issues, bugs, or unexpected acti
 - [ ] Walk to a notorious service deadzone (if you have one), use StraboField
 
 ***
-### Login
+### Login [est. 1 min]
 - [ ] Log out of your StraboField account on the application (Home Menu > Manage: My StraboSpot > Log out) 
 - [ ] Log back into your StraboField account 
 
@@ -82,30 +82,32 @@ _**Follow the instructions below and report any issues, bugs, or unexpected acti
 - [ ] Help > Documentation > Able to open and close files? 
 
 ***
-### Maps 
-- [ ] Do all the buttons on Main Map page function correctly?
-- [ ] Does that map display when `Main Map` is opened through the menu or with the icon in the Spot's Page?
-- [ ] Able to plot a spot,  line, or polygon? Edit?
-- [ ] Able to pan in the map and do additional tiles load?
+### Maps [est. 3 min]
+- [ ] Do all the buttons on Main Map page function correctly? 
+- [ ] Open/Close the home menu
+- [ ] Open/Close the notebook panel
+- [ ] Add a spot to the map
+- [ ] Add a line to the map
+- [ ] Add a polygon to the map
+- [ ] Add a spot within your polygon spot (To view spot nesting: open the notebook panel, select your spot within your polygon spot, click the 3 dot button in the top right of your notebook panel, choose Show Nesting. Verify the new spot is nested within the polygon spot)
+- [ ] Edit your line spots to change the orientation/shape of the line (or a polygon)
+- [ ] Click the 3 dot Map Actions button, choose an action to test (or test all 6!)
+- [ ] In the 3 dot Map Action menu, add a tag to a spot. If no tags are defined, please create a new testing tag
+- [ ] Click the star Map Symbols button, turn on and off features, labels, only 1st measurements, and tag colors 
+- [ ] Click the layer Map Layers button
+- [ ] Move around on the map, do additional tiles load?
 
-- Baselayers (Mapbox Style, Classic, Topo, Satellite, and OpenLayers)
-  - [ ] Able to select different Baselayers when online?
-  - [ ] Able to download maps for offline use and select different baselayers?
-  - [ ] Able to add other basemaps through `Other Basemaps` in the menu?
-  - [ ] Able to select the other basemaps in `Main Map`?
-  - [ ] Able to overlay additional maps and vary the transparency?
+- Baselayers (Mapbox Style, Classic, Topo, Satellite, and OpenLayers) [est. 3 min]
+  - [ ] If online, click the layer Map Layer button and select a new baselayer
+  - [ ] Open Home Menu > MAPS > Manage Offline Maps > Download tiles of current map
+  - [ ] Change your basemap using the layer Map Layers button on the main map view. Download tiles for offline use again (previous step)
+  - [ ] Navigate to Manage Offline Maps section and verify you have 2 different basemap tiles saved for offline use. (Home Menu > MAPS > Manage Offline Maps)
+  - [ ] If you have custom maps in your StraboSpot Account > My Maps: are you able to overlay the custom maps and vary the transparency?
 
-- Main Map 
-  - [ ] Able to open and see map?
-  - [ ] Able to get current location pressing on icon in upper right (mobile only)?
-  - [ ] Able to zoom in and out of map with + and - buttons and/or pinching-in/pinch-out fingers on screen?
-  - [ ] Able to add a spot, line, or polygon to map?
-  - [ ] Able to show/hide and switch, Spots, Datasets, and Online Baselayers (i.g. OSM Streets, Mapbox Satallite, Mapbox Topo)
-  - [ ] Able to save maps for offline use?
-  - [ ] Able to add tags to spots within a polygon?  
-  - [ ] Able to lasso spots for Stereonet?
-  - [ ] Able to continuously nest spots?
-  - [ ] Able to measure distance? 
+- Main Map [est. 1 min]
+  - [ ] Open the application and close home menu and notebook panel, is the main map visible?
+  - [ ] Click the navigation button in the lower left corner, does the map move to your current location? 
+  - [ ] Zoom in and out of map with + and - buttons and/or pinching-in/pinch-out fingers on screen
 
 - Image Basemaps
   - [ ] Do photos selected as image basemaps appear in list?
