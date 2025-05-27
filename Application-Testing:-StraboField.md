@@ -82,7 +82,8 @@ _**Follow the instructions below and report any issues, bugs, or unexpected acti
 - [ ] Help > Documentation > Able to open and close files? 
 
 ***
-### Maps [est. 3 min]
+### Maps 
+#### Main Map [est. 3 min]
 - [ ] Do all the buttons on Main Map page function correctly? 
 - [ ] Open/Close the home menu
 - [ ] Open/Close the notebook panel
@@ -97,88 +98,83 @@ _**Follow the instructions below and report any issues, bugs, or unexpected acti
 - [ ] Click the layer Map Layers button
 - [ ] Move around on the map, do additional tiles load?
 
-- Baselayers (Mapbox Style, Classic, Topo, Satellite, and OpenLayers) [est. 3 min]
-  - [ ] If online, click the layer Map Layer button and select a new baselayer
-  - [ ] Open Home Menu > MAPS > Manage Offline Maps > Download tiles of current map
-  - [ ] Change your basemap using the layer Map Layers button on the main map view. Download tiles for offline use again (previous step)
-  - [ ] Navigate to Manage Offline Maps section and verify you have 2 different basemap tiles saved for offline use. (Home Menu > MAPS > Manage Offline Maps)
-  - [ ] If you have custom maps in your StraboSpot Account > My Maps: are you able to overlay the custom maps and vary the transparency?
+#### Baselayers (Mapbox Style, Classic, Topo, Satellite, and OpenLayers) [est. 3 min]
+- [ ] If online, click the layer Map Layer button and select a new baselayer
+- [ ] Open Home Menu > MAPS > Manage Offline Maps > Download tiles of current map
+- [ ] Change your basemap using the layer Map Layers button on the main map view. Download tiles for offline use again (previous step)
+- [ ] Navigate to Manage Offline Maps section and verify you have 2 different basemap tiles saved for offline use. (Home Menu > MAPS > Manage Offline Maps)
+- [ ] If you have custom maps in your StraboSpot Account > My Maps: are you able to overlay the custom maps and vary the transparency?
 
-- Main Map [est. 1 min]
-  - [ ] Open the application and close home menu and notebook panel, is the main map visible?
-  - [ ] Click the navigation button in the lower left corner, does the map move to your current location? 
-  - [ ] Zoom in and out of map with + and - buttons and/or pinching-in/pinch-out fingers on screen
+#### Main Map [est. 1 min]
+- [ ] Open the application and close home menu and notebook panel, is the main map visible?
+- [ ] Click the navigation button in the lower left corner, does the map move to your current location? 
+- [ ] Zoom in and out of map with + and - buttons and/or pinching-in/pinch-out fingers on screen
 
-- Image Basemaps
-  - [ ] Do photos selected as image basemaps appear in list?
-  - [ ] Able to select and see image as a basemap?
-  - [ ] Able to place spots, lines, and polygons on image?
-  - [ ] Able to edit lines and polygons?
-  - [ ] Able to calculate image width?
+#### Image Basemaps [est. 2 min]
+- [ ] Open a spot and take an image
+- [ ] Turn the image into an image basemap (toggle under image in the notebook panel)
+- [ ] Open the image basemap and add a spot, line, and polygon
+- [ ] Edit the line and polygon spots to change the shape of your initial line/polygon
+- [ ] Open the image information and calculate image width
 
-- Other Basemaps
-  - [ ] Able to add other basemaps from Mapbox Classic, Mapbox Styles, Map Warper, or StraboSpot MyMaps?
-  - [ ] Able to delete other basemaps?
+#### Other Basemaps [est. 1 min if you have additional basemaps]
+- [ ] Add other basemaps from Mapbox Classic, Mapbox Styles, Map Warper, or StraboSpot MyMaps?
+- [ ] Change the transparency of an overlayed basemap (Home Menu > MAPS > Custom Maps)
 
-- Offline Basemaps
-  - [ ] Able to navigate to map by selecting map icon?
-  - [ ] Able to delete offline basemaps (one or all)?
-  - [ ] When offline (in airplane mode for testing), able to open maps previously saved?  
+#### Offline Basemaps [est. 2 min]
+- [ ] View offline basemaps (Home Menu > MAPS > Manage Offline Maps)
+- [ ] Able to delete offline basemaps (one or all)?
+- [ ] Turn device to airplane mode (to simulate working offline) open maps previously saved
 
-- Strat Sections
-  - [ ] Able to see any Strat sections in the dataset? 
+#### Strat Sections [est. 1 min]
+- [ ] View stratigraphy sections in the dataset (Home Menu > MAPS > Strat Sections)  
 
 ***
-### Spots Page
-- [ ] Able to open Spots Page from home menu?
-- [ ] Able to add a spot and does the form to add information open correctly?
-- [ ] Able to rename a spot?
+### Spots Page [est. 3 min]
+- [ ] Open Spots Page from home menu
+- [ ] Add a spot. Does the form to add information open correctly?
+- [ ] Rename a spot
 - [ ] Do all the buttons in the Spot's page work correctly (i.e. does the maps button take you to a map or camera open the camera)?
-- [ ] Able to open and add pages from "More" button? (may need to turn on "Testing Mode" form Miscellaneous Menu for some pages)
-- [ ] Do additional pages (i.e. Orientations, Images, Nesting, etc.) open from Spot's Page and function correctly?
-- [ ] Does the input information save when navigating to different pages and back?
-- [ ] Does a list of Spots appear in main Spots page?
-- [ ] Able to filter spots (pressing the first icon on the top right)?
-- [ ] Able to delete or copy a Spot? 
-- [ ] Able to add a spot by touching the `+` button?
-- [ ] Does the Camera button open the camera on device?
-- [ ] Able to set location to your location?
-- [ ] Able to delete a spot?
+- [ ] Open and add pages from "More" button? (may need to turn on "Testing Mode" form Miscellaneous Menu for some pages)
+- [ ] Open additional pages (i.e. Orientations, Images, Nesting, etc.) from the Spot Page in the Notebook Panel. Do the pages function?
+- [ ] Add information to a new page within your spot. Click 'Return to Overview' - does the newly added information save to the active spot? 
+- [ ] Check the list of all spots (Home Menu > ATTRIBUTES > Spots). Are all spots visible and accurate? 
+- [ ] Filter the spot list using the top views and the filter line button on the top right of the home menu pane
+- [ ] Open a spot, click 3 dot button in top right corner of spot page (Notebook Panel). Copy a spot. Delete the newly copied spot. 
   
-
 ***
-### Images
-- [ ] Able to add an image from a file?
-- [ ] Able to add an image from Camera?
-- [ ] Able to add image description for each image through image properties button (i)?
-- [ ] Able to sketch on image?
-- [ ] Able to set an image as a basemap?
+### Images [est. 3 min]
+- [ ] Open a spot, click the camera page on the notebook panel: take an image (Take), add a image from your device (Import), create a sketch (Sketch)
+- [ ] Add an image description for an image through image properties button (i)
+- [ ] Add a sketch on an image
+- [ ] Turn an image into a basemap using the toggle below the image in the Notebook Panel
 - [ ] All buttons on Images Page function correctly?
-- [ ] Able to link and un-link images through Images page in the menu?
 - [ ] Able to delete/save an image through the image properties button (i)?
- - Images Page (from home menu)
-   - [ ] Do photos taken or uploaded in spot appear here?
-   - [ ] Able to select image and go to corresponding spot?
-      - [ ] Able to add additional images (Take new image or select from file)
-   - [ ] Able to filter images based on type (i.g. Photo, Sketch, Thin Section, etc.)
+#### Images Page (Home Menu > ATTRIBUTES > Image Gallery)
+ - [ ] Do photos taken or uploaded in spot appear? 
+ - [ ] Select an image and go to corresponding spot
+ - [ ] Add additional images (Take new image or select from file)
 
 ***
-### Primary Features
+### Primary Features [est. time will vary depending on amount tested]
 **High priority**, _In testing mode_
 
 - **Geologic Units**
-   - [ ] Able to view geologic units? Edit and delete? 
-   - [ ] Home Menu > Geologic Units > Able to see all associated spots? 
-   - [ ] Home Menu > Geologic Units > Able to change unit colors? 
+   - [ ] Open Home Menu > ATTRIBUTES > Geologic Units: are all geologic units visible?
+   - [ ] Create a new geologic unit
+   - [ ] Add a spot to the new geologic unit. Go back to the main geologic units page, are the number of spots associated with geologic units in the menu visible?
+   - [ ] Change the unit color of a geologic unit (top right of menu panel) 
  - **Notes**
-   - [ ] Able to add notes to spots? Able to edit and delete?
-   - [ ] Able to create note templates? Able to edit and delete? 
+   - [ ] Add notes to a spot and 'Return to Overview'
+   - [ ] Open note, edit and 'Return to Overview'
+   - [ ] Open note, delete all text and 'Return to Overview'
+   - [ ] Create a note template. Edit and delete the note template
  - **Measurements**
    - [ ] Linear Measurement: add, edit, delete? Input manually or measure on device? 
    - [ ] Planar Measurement: add, edit, delete? Input manually or measure on device? 
    - [ ] Linear and Planar Measurement: add, edit, delete? Input manually or measure on device? 
    - [ ] Ability to create measurement templates? Edit and delete? 
- - **Samples (Home Menu)**
+ - **Samples (Home Menu > ATTRIBUTES > Samples)**
    - [ ] Do samples collected within Spots display?
    - [ ] Does selecting a sample go to the corresponding spot?
    - [ ] Does deleting the sample remove it?
@@ -186,7 +182,7 @@ _**Follow the instructions below and report any issues, bugs, or unexpected acti
    - [ ] Ability to add new sample?
    - [ ] Ability to edit sample metadata?
    - [ ] Ability to delete sample? 
- - **Tags (Home Menu)**
+ - **Tags (Home Menu > ATTRIBUTES > Tags)**
    - [ ] Ability to add tags? Edit and delete tags? 
  - [ ] **3D Structures (add, edit, delete)**
  - [ ] **Other Features (add, edit, delete)**
