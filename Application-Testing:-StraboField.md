@@ -17,8 +17,14 @@ If you have any questions or suggestions, please contact us at strabospot@gmail.
 **If you find a problem with the app please click the `Issues` button above and fill out a ticket.**  
 
 ***
-### Device Check [est. 3 min]
+### Device [est. 3 min]
 _**Follow the instructions below and report any issues, bugs, or unexpected actions while using StraboField. Use any and all devices you have available (apple, android, phone, tablet). **_
+**Smartphone (please complete the following information):**
+ - Device: [e.g. iPhone6]
+ - OS: [e.g. iOS8.1]
+ - StraboSpot Version [e.g. 1.84]
+
+#### Device Testing
 - [ ] Uninstall StraboField on your device
 - [ ] Install StraboField on your device from the application store
 - [ ] Open a project from device or server
